@@ -13962,6 +13962,11 @@ links:
         desc: A math expression. See the doc for more information.
         type: string
         ext: true
+    number_or_expression:
+        or:
+          - type: number
+          - title: expression
+            link: expression
     fabric_load_conditions:
         desc: Checks if namespaces or mods are loaded, and loads this power if true.
         type: object
